@@ -3,7 +3,7 @@
 Procedural 3D buildings from a short text file, built for coding agents: walls, windows, roofs,
 towers and ruins exported as GLB, breakable into pieces, with a rendered preview sheet.
 
-**Free for noncommercial use. Commercial use needs a licence: javi@intrane.fr** ([intrane.fr](https://intrane.fr))
+**Free for noncommercial use. Commercial use needs a licence: javi@intrane.fr** ([Machin Technologies](https://machin-technologies.intrane.fr))
 
 ## Install (Linux x86_64)
 
