@@ -21,6 +21,12 @@ towers and ruins exported as GLB, breakable into pieces, with a rendered preview
 
 Textures need [texgen](https://github.com/javimosch/machin-texgen/releases); without it, materials are flat colours.
 
+## Telemetry
+
+pignon sends one anonymous usage event per run: tool, version, OS, architecture, the command name, whether it failed, and the time. It never sends arguments, file names or contents, paths, hostnames or any id. It is sent by `curl` after the result is written, never delays a command, and silently does nothing if it cannot connect. The first run prints a notice on stderr.
+
+Turn it off with `PIGNON_TELEMETRY=0`, `DO_NOT_TRACK=1` or `pignon telemetry --off`. It is off in CI. `pignon telemetry` prints the exact next payload, and `PIGNON_TELEMETRY_URL` points it at a collector of your own. It follows [cli-telemetry-spec](https://github.com/javimosch/cli-telemetry-spec).
+
 ## Licence
 
 [PolyForm Noncommercial 1.0.0](LICENSE): personal, hobby, study and other noncommercial use is free.
