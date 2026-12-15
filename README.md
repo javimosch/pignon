@@ -7,8 +7,8 @@ towers and ruins exported as GLB, breakable into pieces, with a rendered preview
 
 ## Install (Linux x86_64)
 
-    B=https://github.com/javimosch/pignon/releases/latest/download
-    curl -fsSLO $B/pignon-linux-x86_64 -O $B/pignon-linux-x86_64.sha256
+    curl -fsSLO https://github.com/javimosch/pignon/releases/latest/download/pignon-linux-x86_64
+    curl -fsSLO https://github.com/javimosch/pignon/releases/latest/download/pignon-linux-x86_64.sha256
     sha256sum -c pignon-linux-x86_64.sha256
     install -Dm755 pignon-linux-x86_64 ~/.local/bin/pignon
 
