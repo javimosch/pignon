@@ -34,4 +34,4 @@ This is not open source, and the source is not published.
 
 **Commercial use needs a licence.** That includes using pignon on a commercial project, and making
 buildings or textures for one with it or its recipes. You may evaluate it commercially for 30 days
-without one. To buy, write to **javi@intrane.fr**. Price on request.
+without one. To buy, pay 99 EUR once for a business of up to 10 people, covering all the Machin Technologies commercial tools: [price and licence terms](https://machin-technologies.intrane.fr/#terms). Larger companies: **javi@intrane.fr**.
